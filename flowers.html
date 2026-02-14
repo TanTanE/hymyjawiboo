@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Your Flowers 💐</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(#fff0f6, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.wrapper {
+  text-align: center;
+}
+
+/* BOUQUET */
+.bouquet {
+  position: relative;
+  width: 360px;
+  height: 420px;
+  margin: auto;
+}
+
+/* FLOWER */
+.flower {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+}
+
+.petal {
+  position: absolute;
+  width: 22px;
+  height: 42px;
+  background: white;
+  border-radius: 50%;
+  top: 0;
+  left: 29px;
+  transform-origin: bottom center;
+}
+
+.petal:nth-child(1){transform:rotate(0deg);}
+.petal:nth-child(2){transform:rotate(30deg);}
+.petal:nth-child(3){transform:rotate(60deg);}
+.petal:nth-child(4){transform:rotate(90deg);}
+.petal:nth-child(5){transform:rotate(120deg);}
+.petal:nth-child(6){transform:rotate(150deg);}
+.petal:nth-child(7){transform:rotate(180deg);}
+.petal:nth-child(8){transform:rotate(210deg);}
+.petal:nth-child(9){transform:rotate(240deg);}
+.petal:nth-child(10){transform:rotate(270deg);}
+.petal:nth-child(11){transform:rotate(300deg);}
+.petal:nth-child(12){transform:rotate(330deg);}
+
+.center {
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  background: radial-gradient(circle, #ffdc5e, #f4b400);
+  border-radius: 50%;
+  top: 28px;
+  left: 28px;
+}
+
+/* STEM */
+.stem {
+  position: absolute;
+  width: 4px;
+  height: 160px;
+  background: #3c7a3c;
+  left: 38px;
+  top: 75px;
+  border-radius: 2px;
+}
+
+/* RANDOM FLOWER POSITIONS */
+.f1 { top: 20px; left: 140px; }
+.f2 { top: 60px; left: 80px; }
+.f3 { top: 60px; left: 200px; }
+.f4 { top: 120px; left: 40px; }
+.f5 { top: 120px; left: 160px; }
+.f6 { top: 120px; left: 260px; }
+.f7 { top: 180px; left: 100px; }
+.f8 { top: 180px; left: 220px; }
+
+/* RIBBON */
+.ribbon {
+  position: absolute;
+  width: 120px;
+  height: 40px;
+  background: #f7d7e8;
+  bottom: 40px;
+  left: 120px;
+  border-radius: 20px;
+}
+
+.ribbon::before,
+.ribbon::after {
+  content: "";
+  position: absolute;
+  width: 60px;
+  height: 30px;
+  background: #f7d7e8;
+  border-radius: 20px;
+  top: 5px;
+}
+
+.ribbon::before { left: -40px; transform: rotate(-20deg); }
+.ribbon::after { right: -40px; transform: rotate(20deg); }
+
+/* TEXT */
+.text {
+  margin-top: 20px;
+  font-size: 24px;
+  color: #c2185b;
+  font-weight: 600;
+}
+
+.sub {
+  font-size: 16px;
+  opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <div class="bouquet">
+
+    <!-- FLOWERS -->
+    <div class="flower f1">
+      <div class="stem"></div>
+      <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+      <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+      <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+      <div class="center"></div>
+    </div>
+
+    <div class="flower f2"> <div class="stem"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="center"></div></div>
+    <div class="flower f3"> <div class="stem"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="center"></div></div>
+    <div class="flower f4"> <div class="stem"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="center"></div></div>
+    <div class="flower f5"> <div class="stem"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="center"></div></div>
+    <div class="flower f6"> <div class="stem"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="center"></div></div>
+    <div class="flower f7"> <div class="stem"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="center"></div></div>
+    <div class="flower f8"> <div class="stem"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="center"></div></div>
+
+    <div class="ribbon"></div>
+  </div>
+
+  <div class="text">These daisies are for you 💐</div>
+  <div class="sub">Made with love, just for you</div>
+
+</div>
+
+</body>
+</html>
